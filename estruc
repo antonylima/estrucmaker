@@ -1,0 +1,22 @@
+/
+├── config/
+│   ├── database.php
+│   └── config.php
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── includes/
+│   ├── header.php
+│   ├── footer.php
+│   └── functions.php
+├── pages/
+│   ├── index.php
+│   ├── add.php
+│   ├── edit.php
+│   └── view.php
+├── api/
+│   ├── files.php
+│   └── delete.php
+├── db.php
+└── index.php
